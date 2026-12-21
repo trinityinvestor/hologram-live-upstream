@@ -16,7 +16,7 @@ const DIST = join(SITE, "dist");
 const KIT = join(SITE, "vendor", "hologram-brand-kit");
 const base = process.env.BASE || "/";
 const REPO = "https://github.com/Hologram-Technologies/hologram-live/tree/main/apps/model-hub";
-const INDEX = "https://github.com/humuhumu33/hologram-api";
+const INDEX = "https://github.com/trinityinvestor/hologram-api";
 
 const data = JSON.parse(await readFile(join(SITE, "data", "models.json"), "utf8"));
 const models = R.prepare(data.models, data.snapshot);

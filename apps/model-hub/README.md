@@ -123,7 +123,7 @@ just model-hub-data   # refresh the catalog snapshot
 The documentation itself is always built from its latest `docs-v*` tag.
 
 The catalog comes from Hugging Face's trending list joined with the model address index at
-`humuhumu33.github.io/hologram-api` (`HOLOGRAM_API` overrides it; `HF_TOKEN` avoids rate limits).
+`trinityinvestor.github.io/hologram-api` (`HOLOGRAM_API` overrides it; `HF_TOKEN` avoids rate limits).
 
 ## Brand kit
 

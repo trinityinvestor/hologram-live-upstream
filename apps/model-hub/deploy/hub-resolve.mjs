@@ -55,7 +55,7 @@ async function model(id) {
 
 // The site publishes file lists for the models it shows (the trending ones). Every other model of the address index,
 // the pinned ones included, is read from the index itself and kept for ten minutes.
-const API = process.env.HOLOGRAM_API || "https://humuhumu33.github.io/hologram-api";
+const API = process.env.HOLOGRAM_API || "https://trinityinvestor.github.io/hologram-api";
 const PINS = process.env.HUB_PINS || "https://hub.uor.foundation/pins.json";
 const remote = new Map();
 let pins = { at: 0, doc: { models: {} } };

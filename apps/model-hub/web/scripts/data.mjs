@@ -14,7 +14,7 @@ const SITE = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(SITE, "data");
 const AVATARS = join(SITE, "public", "avatars");
 const HF = "https://huggingface.co";
-const API = process.env.HOLOGRAM_API || "https://humuhumu33.github.io/hologram-api";
+const API = process.env.HOLOGRAM_API || "https://trinityinvestor.github.io/hologram-api";
 // Models whose bytes are stored on a Hologram registry, published as models/<owner>/<name>:<revision>.
 const HUB = process.env.MODEL_HUB_REGISTRY || "hub.uor.foundation";
 const LIMIT = Number(process.argv[process.argv.indexOf("--limit") + 1]) || 500;
@@ -218,7 +218,7 @@ async function main() {
   const addressed = models.filter((m) => m.state === "addressed");
   const out = {
     snapshot: new Date().toISOString().slice(0, 10),
-    source: { trending: `${HF}/api/models?sort=trendingScore`, index: "https://humuhumu33.github.io/hologram-api/v1/index.json" },
+    source: { trending: `${HF}/api/models?sort=trendingScore`, index: "https://trinityinvestor.github.io/hologram-api/v1/index.json" },
     totals: { models: models.length, addressed: addressed.length, weightBytes: addressed.reduce((s, m) => s + (m.weightBytes || 0), 0) },
     models,
   };

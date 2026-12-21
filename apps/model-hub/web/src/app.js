@@ -230,7 +230,7 @@ function archive() {
     const store = await caches.open("model-hub-archive").catch(() => null);
     const cached = store ? await store.match(key) : null;
     if (cached) return new Uint8Array(await cached.arrayBuffer());
-    hasher ||= (await import("https://humuhumu33.github.io/hologram-api/vendor/hash-wasm/index.esm.min.js")).createBLAKE3;
+    hasher ||= (await import("https://trinityinvestor.github.io/hologram-api/vendor/hash-wasm/index.esm.min.js")).createBLAKE3;
     const sources = [];
     if (ledger.mirror) sources.push([`${ledger.mirror}${entry.date}/${path}`, 8000]);
     sources.push([key, 120000]); // a cold day on the gateway: 25 to 55 s per file measured
@@ -358,7 +358,7 @@ function model() {
   function probeAll(force) {
     if (probing && !force) return probing;
     probing = (async () => {
-      const api = await import("https://humuhumu33.github.io/hologram-api/hologram.js");
+      const api = await import("https://trinityinvestor.github.io/hologram-api/hologram.js");
       const doc = await api.resolve(id, { manifest: pinned });
       const file = doc.files.find((f) => f.path === button.dataset.probe);
       const results = await Promise.all(sources.filter((s) => !s.pull).map((s) => check(api, file, s)));
@@ -663,7 +663,7 @@ function downloads({ onOpen } = {}) {
     cancel.onclick = () => { cancelled = true; };
     const [{ ZipWriter }, { createSHA256 }] = await Promise.all([
       import("./zip.mjs"),
-      import("https://humuhumu33.github.io/hologram-api/vendor/hash-wasm/index.esm.min.js"),
+      import("https://trinityinvestor.github.io/hologram-api/vendor/hash-wasm/index.esm.min.js"),
     ]);
     const zip = new ZipWriter((bytes) => (out ? out.write(bytes) : parts.push(bytes)));
     let done = 0, doneBytes = 0, failure = null;

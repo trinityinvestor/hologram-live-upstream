@@ -176,7 +176,7 @@ const queued = data.models.find((m) => m.state !== "addressed");
     const t0 = performance.now();
     let received, error;
     try {
-      const api = await import("https://humuhumu33.github.io/hologram-api/hologram.js");
+      const api = await import("https://trinityinvestor.github.io/hologram-api/hologram.js");
       const doc = await api.resolve(qwen.id, { manifest: qwen.manifest });
       received = hexToBytes(doc.manifest.split(":")[1]);
     } catch (e) { error = e; }

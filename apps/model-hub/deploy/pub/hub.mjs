@@ -20,7 +20,7 @@ const TOKEN = process.env.HUB_PUBLISH_TOKEN || env.HUB_PUBLISH_TOKEN || "";
 const READ_TOKEN = process.env.HUB_READ_TOKEN || ""; // set when talking to the bare server inside its network; sent to HUB only
 const STATE = process.env.HUB_STATE || ""; // canonical descriptor file on the host; without it the descriptor is read over HTTP
 const HF = "https://huggingface.co";
-const API = "https://humuhumu33.github.io/hologram-api";
+const API = "https://trinityinvestor.github.io/hologram-api";
 const CHUNK = 16 * 1024 * 1024; // half the server's 32 MiB body limit, and small enough for the registry's 3x upload buffering
 
 const MEDIA = {
