@@ -12,7 +12,7 @@ set -euo pipefail
 ID=${1:?usage: pin-model.sh owner/name}
 HUB=/root/hub
 TM=$HUB/tm
-API=https://humuhumu33.github.io/hologram-api
+API=https://trinityinvestor.github.io/hologram-api
 BUCKET=hologram-model-hub
 PINS=$HUB/pins.json
 LOG=$HUB/logs/pin.log
